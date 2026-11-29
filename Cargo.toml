@@ -1,4 +1,4 @@
 [workspace]
-members = ["cli", "core" , "iterators-and-closures"]
+members = ["cli", "core" , "iterators-and-closures", "lifetimes"]
 
 
