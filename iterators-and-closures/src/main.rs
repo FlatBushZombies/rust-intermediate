@@ -1,5 +1,5 @@
 fn main() {
-    let prices = vec![3.50, 9.90, 12.20, 4.9900, 6.00];
+    let prices = vec![3.50, 9.90, 12.20, 4.9900, 2.00];
 
     let total: f64 = prices.iter()
     .filter(|p| **p > 5.0)
