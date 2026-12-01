@@ -18,6 +18,10 @@ name = "core"
 version = "0.1.0"
 
 [[package]]
+name = "error-handling"
+version = "0.1.0"
+
+[[package]]
 name = "iterators-and-closures"
 version = "0.1.0"
 
